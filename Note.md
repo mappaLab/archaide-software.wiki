@@ -9,4 +9,5 @@ Ho scaricato via torrent la rete gia' allenata `tensorflow-resnet-pretrained-201
 * senza immagini non possiamo girare e capire fino in fondo se il codice e' ok e di che natura sara' l'output.
 
 **PointNet**
-* nel , il link al repository PointNet-ArchAIDE (la rete modificata secondo le esigenze del progetto) e' rotto. E' necessario recuperare un link funzionante. **_NEVIO_**
+* nelle istruzioni del readme, il link al repository PointNet-ArchAIDE (la rete modificata secondo le esigenze del progetto) e' rotto. E' necessario recuperare un link funzionante. **_NEVIO_**
+* per comodita' lo metto anche qui: [questo](https://github.com/barak-itkin/pointnet-archaide) e' il link che non funziona. Sembrerebbe essere sempre un repository di Barak, ma tra i repository nel suo profilo non lo vedo.
